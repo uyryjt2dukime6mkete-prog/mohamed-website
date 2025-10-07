@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0fff0;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      font-size: 26px;
+    }
+    .store {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      padding: 15px;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 180px;
+      height: 180px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+    .price {
+      font-weight: bold;
+      color: #4CAF50;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    footer {
+      background: #333;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>🐉 Dragon Store 🐉</header>
+
+  <div class="store">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Raccoon_procyon_lotor.jpg" alt="Racoon">
+      <h3>Racoon</h3>
+      <p class="price">650 Robux</p>
+      <button onclick="buy('Racoon')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg" alt="Butterfly">
+      <h3>Butterfly</h3>
+      <p class="price">450 Robux</p>
+      <button onclick="buy('Butterfly')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Domestic_Goose.jpg" alt="Mega Golden Goose">
+      <h3>Mega Golden Goose</h3>
+      <p class="price">250 Robux</p>
+      <button onclick="buy('Mega Golden Goose')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Mute_swan_Vrhnika.jpg" alt="Swan">
+      <h3>Swan</h3>
+      <p class="price">150 Robux</p>
+      <button onclick="buy('Swan')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Mimic_octopus.jpg" alt="Mimic">
+      <h3>4 Mimic</h3>
+      <p class="price">350 Robux</p>
+      <button onclick="buy('Mimic')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Dragonfly_Aeshna_juncea_male_01.jpg" alt="Dragon Fly">
+      <h3>2 Dragon Fly Rainbow</h3>
+      <p class="price">400 Robux</p>
+      <button onclick="buy('Dragon Fly Rainbow')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Kitsune_by_Andreas-M%C3%BCller.jpg" alt="Red Kitsune">
+      <h3>Red Kitsune</h3>
+      <p class="price">1200 Robux</p>
+      <button onclick="buy('Red Kitsune')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Griffin_Rampant.svg" alt="Griffin">
+      <h3>Griffin</h3>
+      <p class="price">300 Robux</p>
+      <button onclick="buy('Griffin')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Kitsune.jpg" alt="Corrupt Kitsune">
+      <h3>Corrupt Kitsune</h3>
+      <p class="price">200 Robux</p>
+      <button onclick="buy('Corrupt Kitsune')">شراء</button>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Tyrannosaurus_rex_life_restoration.jpg" alt="Mega T-Rex">
+      <h3>Mega T-Rex</h3>
+      <p class="price">300 Robux</p>
+      <button onclick="buy('Mega T-Rex')">شراء</button>
+    </div>
+  </div>
+
+  <footer>
+    Made by Mohamed
+  </footer>
+
+  <script>
+    function buy(animal) {
+      alert("لو حابب تشتري " + animal + " كلم الحساب: elnegm_tk");
+    }
+  </script>
+</body>
+</html>
+https://dragon-store.netlify.app
+
